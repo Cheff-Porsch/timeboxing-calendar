@@ -1,0 +1,232 @@
+BEGIN:VCALENDAR
+PRODID:-//Life Assistant Universal Timeboxing//DE
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+X-LIC-LOCATION:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:timeboxing-universal-0@lifeassistant
+DTSTAMP:20250901T184550
+DTSTART;TZID=Europe/Berlin:20250903T044500
+DTEND;TZID=Europe/Berlin:20250903T060000
+SUMMARY:Morgenroutine
+DESCRIPTION:Wasser trinken + Gesicht waschen (5 Min)\nAtemübung: Box Breathing 4-4-4-4 (5 Min)\nMeditation (10 Min)\nJournaling (5 Min): Dankbarkeit, Intention, Loslassen\nTarot: 1 Karte ziehen (3 Min)\nLesen (20 Min Seneca/Sharma)\n1 Gedanke notieren (2 Min)
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:timeboxing-universal-1@lifeassistant
+DTSTAMP:20250901T184550
+DTSTART;TZID=Europe/Berlin:20250903T060000
+DTEND;TZID=Europe/Berlin:20250903T063000
+SUMMARY:Vorbereitung Arbeit
+DESCRIPTION:Arbeitsplatz herrichten\nTagesfokus: 3 wichtigste To-dos + 1 privates Mini-To-do
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:timeboxing-universal-2@lifeassistant
+DTSTAMP:20250901T184550
+DTSTART;TZID=Europe/Berlin:20250903T063000
+DTEND;TZID=Europe/Berlin:20250903T083000
+SUMMARY:Arbeit – Block 1
+DESCRIPTION:Deep Work: wichtigste Aufgaben zuerst
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:timeboxing-universal-3@lifeassistant
+DTSTAMP:20250901T184550
+DTSTART;TZID=Europe/Berlin:20250903T083000
+DTEND;TZID=Europe/Berlin:20250903T090000
+SUMMARY:Hundespaziergang
+DESCRIPTION:30 Min Spaziergang mit Hund
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:timeboxing-universal-4@lifeassistant
+DTSTAMP:20250901T184550
+DTSTART;TZID=Europe/Berlin:20250903T090000
+DTEND;TZID=Europe/Berlin:20250903T113000
+SUMMARY:Arbeit – Block 2
+DESCRIPTION:E-Mails max. 20 Min\n30 Min Unterlagen (1 Stapel)\nRest: Fachaufgaben
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:timeboxing-universal-5@lifeassistant
+DTSTAMP:20250901T184550
+DTSTART;TZID=Europe/Berlin:20250903T113000
+DTEND;TZID=Europe/Berlin:20250903T122000
+SUMMARY:Mittagspause + Einkauf & Essen
+DESCRIPTION:Einkaufsliste:\n- Proteine: Hähnchen/Tofu, Skyr\n- KH: Quinoa/Reis, Wraps\n- Gemüse: TK-Mix, Salat/Spinat, Paprika, Beeren\n- Fette: Olivenöl, Zitronen, Nüsse\n- Getränke: Wasser, Erbsendrink\n\nSchnelles Rezept: Protein Bowl = Quinoa/Reis + Gemüse + Protein + Dressing (Öl+Zitrone)
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:timeboxing-universal-6@lifeassistant
+DTSTAMP:20250901T184550
+DTSTART;TZID=Europe/Berlin:20250903T122000
+DTEND;TZID=Europe/Berlin:20250903T153000
+SUMMARY:Arbeit – Block 3
+DESCRIPTION:To-dos abschließen\n15 Min: Planung für morgen
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:timeboxing-universal-7@lifeassistant
+DTSTAMP:20250901T184550
+DTSTART;TZID=Europe/Berlin:20250903T153000
+DTEND;TZID=Europe/Berlin:20250903T160000
+SUMMARY:Hundespaziergang
+DESCRIPTION:30 Min Spaziergang, Kopf frei
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:timeboxing-universal-8@lifeassistant
+DTSTAMP:20250901T184550
+DTSTART;TZID=Europe/Berlin:20250903T160000
+DTEND;TZID=Europe/Berlin:20250903T161500
+SUMMARY:Umziehen + Setup Training
+DESCRIPTION:Umziehen, Wasser trinken, Timer setzen
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:timeboxing-universal-9@lifeassistant
+DTSTAMP:20250901T184550
+DTSTART;TZID=Europe/Berlin:20250903T161500
+DTEND;TZID=Europe/Berlin:20250903T170000
+SUMMARY:Home-Workout (Bodyweight)
+DESCRIPTION:Warm-up (5 Min): Armkreisen, Schulterblattmobilität, Cat-Cow, Air Squats\n\nWorkout (30 Min):\n- Squats 4×12\n- Glute Bridges 3×15\n- Push-ups 3×8–12\n- Inverted Rows 3×10\n- Side Plank 3×20–30s\n- Superman Hold 3×30s\n\nCooldown (5 Min): Schulter/Hüftmobilität, Atmung
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:timeboxing-universal-10@lifeassistant
+DTSTAMP:20250901T184550
+DTSTART;TZID=Europe/Berlin:20250903T170000
+DTEND;TZID=Europe/Berlin:20250903T180000
+SUMMARY:Dusche + Abendessen vorbereiten
+DESCRIPTION:Regeneration, Abendessen vorbereiten
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:timeboxing-universal-11@lifeassistant
+DTSTAMP:20250901T184550
+DTSTART;TZID=Europe/Berlin:20250903T180000
+DTEND;TZID=Europe/Berlin:20250903T190000
+SUMMARY:Abendessen
+DESCRIPTION:Leicht, proteinreich
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:timeboxing-universal-12@lifeassistant
+DTSTAMP:20250901T184550
+DTSTART;TZID=Europe/Berlin:20250903T190000
+DTEND;TZID=Europe/Berlin:20250903T200000
+SUMMARY:Projektzeit Unterlagen
+DESCRIPTION:Unterlagen sortieren (1–2 Stapel)\nHandyvertrag Vater kündigen vorbereiten
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:timeboxing-universal-13@lifeassistant
+DTSTAMP:20250901T184550
+DTSTART;TZID=Europe/Berlin:20250903T200000
+DTEND;TZID=Europe/Berlin:20250903T210000
+SUMMARY:Eigenzeit
+DESCRIPTION:Tarot-Reflexionskarte (3 Min)\nJournal: bester Moment (5 Min)\nLesen (20–30 Min Kahneman/Harari)\n1 Notiz für morgen
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:timeboxing-universal-14@lifeassistant
+DTSTAMP:20250901T184550
+DTSTART;TZID=Europe/Berlin:20250903T210000
+DTEND;TZID=Europe/Berlin:20250903T220000
+SUMMARY:Entspannung
+DESCRIPTION:Stretching, Musik, kein Handy
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:timeboxing-universal-15@lifeassistant
+DTSTAMP:20250901T184550
+DTSTART;TZID=Europe/Berlin:20250903T220000
+DTEND;TZID=Europe/Berlin:20250904T044500
+SUMMARY:Schlaf
+DESCRIPTION:Licht aus, Schlaf bis 04:45
+BEGIN:VALARM
+TRIGGER:-PT5M
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung
+END:VALARM
+END:VEVENT
+END:VCALENDAR
